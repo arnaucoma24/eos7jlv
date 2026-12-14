@@ -27,7 +27,7 @@ def read_header():
 # that persists gives that molecule an empty row, as before; if the service never
 # answers at all, fail loudly rather than write empty rows for every molecule.
 ATTEMPTS = 8
-TIMEOUT = 120  # seconds per request
+TIMEOUT = 20   # seconds per request
 PAUSE = 10     # seconds between attempts
 
 
